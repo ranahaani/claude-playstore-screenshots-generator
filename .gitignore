@@ -1,0 +1,38 @@
+# Credentials — never commit these
+*.json
+!package.json
+service-account.json
+key.json
+credentials.json
+*.p12
+*.pem
+
+# Generated assets
+store_assets/
+*.jpg
+*.png
+*.jpeg
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.swp
